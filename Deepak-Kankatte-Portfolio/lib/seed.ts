@@ -1,0 +1,106 @@
+import type { State, Solve } from './types';
+import { githubUrl } from './profile';
+// Owner-supplied public work. The LeetCode capture shows relative dates only.
+// Never convert the screenshot date into a solve date or use it for streaks.
+const ac: [number, string, Solve['difficulty'], string][] = [
+  [543, 'Diameter of Binary Tree', 'Easy', 'trees'],
+  [102, 'Binary Tree Level Order Traversal', 'Medium', 'trees'],
+  [226, 'Invert Binary Tree', 'Easy', 'trees'],
+  [100, 'Same Tree', 'Easy', 'trees'],
+  [104, 'Maximum Depth of Binary Tree', 'Easy', 'trees'],
+  [19, 'Remove Nth Node From End of List', 'Medium', 'linked lists'],
+  [2, 'Add Two Numbers', 'Medium', 'linked lists'],
+  [141, 'Linked List Cycle', 'Easy', 'linked lists'],
+  [649, 'Dota2 Senate', 'Medium', 'queues'],
+  [21, 'Merge Two Sorted Lists', 'Easy', 'linked lists'],
+  [206, 'Reverse Linked List', 'Easy', 'linked lists'],
+  [232, 'Implement Queue using Stacks', 'Easy', 'stacks'],
+  [641, 'Design Circular Deque', 'Medium', 'queues'],
+  [933, 'Number of Recent Calls', 'Easy', 'queues'],
+  [739, 'Daily Temperatures', 'Medium', 'stacks'],
+];
+export function initialState(): State {
+  return {
+    repos: [
+      {
+        name: 'LensPilot-AI',
+        githubId: 1503539479,
+        description: 'Conversational eyewear shopping with verified carts and stock change recovery.',
+        language: 'Python',
+        pushedAt: '2026-12-19T17:55:56Z',
+        approved: true,
+        featured: true,
+        hidden: false,
+        verifiedAt: '2026-12-23T20:52:13.629Z',
+      },
+      {
+        name: 'return-risk-scorer',
+        githubId: 1343335899,
+        description: 'Cost-aware return risk scoring for the Razorpay AI Buildathon.',
+        language: 'Python',
+        pushedAt: '2026-09-01T02:50:18Z',
+        approved: true,
+        featured: true,
+        hidden: false,
+        verifiedAt: '2026-12-23T20:52:13.630Z',
+      },
+    ],
+    lastSync: null,
+    deliveries: [],
+    entries: [
+      {
+        id: 'inceptrix',
+        date: '2026-12-23',
+        category: 'hackathons',
+        title: 'Borrowed Proof AI',
+        body: 'I rewrote my Inceptrix pitch around the solution.',
+        published: true,
+      },
+      {
+        id: 'threads',
+        date: '2026-12-22',
+        category: 'dsa',
+        title: 'Threaded binary trees',
+        body: 'I studied how a thread points to the next node during an inorder traversal without a stack.',
+        published: true,
+      },
+      {
+        id: 'memory',
+        date: '2026-12-21',
+        category: 'learning',
+        title: 'How paging works',
+        body: 'I studied how an operating system maps a logical page to a physical frame. The offset stays the same.',
+        published: true,
+      },
+      {
+        id: 'visionhack',
+        repo: 'LensPilot-AI',
+        url: githubUrl + '/LensPilot-AI',
+        date: '2026-12-19',
+        category: 'projects',
+        title: 'LensPilot AI',
+        body: 'I built an eyewear shopping assistant for VisionHack. It checks the full price and stock before a shopper reserves a pair.',
+        published: true,
+      },
+      {
+        id: 'returnrisk',
+        repo: 'return-risk-scorer',
+        url: githubUrl + '/return-risk-scorer',
+        date: '2026-09-01',
+        category: 'projects',
+        title: 'Return risk scorer',
+        body: 'I worked on a model for the Razorpay AI Buildathon to estimate the risk of a return and compare the cost of different decisions.',
+        published: true,
+      },
+    ],
+    solves: ac.map(([problem, title, difficulty, topic]) => ({
+      id: 'record-' + problem,
+      problem,
+      title,
+      difficulty,
+      topics: [topic],
+      date: '2026-12-23',
+      recordedOnly: true,
+    })),
+  };
+}

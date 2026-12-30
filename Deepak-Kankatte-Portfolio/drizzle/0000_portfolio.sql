@@ -1,0 +1,1 @@
+CREATE TABLE portfolio (id INTEGER PRIMARY KEY, version INTEGER NOT NULL, payload TEXT NOT NULL);

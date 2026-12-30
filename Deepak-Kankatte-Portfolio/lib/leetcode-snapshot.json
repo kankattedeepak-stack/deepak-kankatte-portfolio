@@ -1,0 +1,141 @@
+{
+  "username": "12Bn7TnlNV",
+  "checkedAt": "2026-12-23T20:52:31.804Z",
+  "total": 121,
+  "easy": 83,
+  "medium": 38,
+  "hard": 0,
+  "recent": [
+    {
+      "slug": "diameter-of-binary-tree",
+      "title": "Diameter of Binary Tree",
+      "timestamp": 1797426166
+    },
+    {
+      "slug": "binary-tree-level-order-traversal",
+      "title": "Binary Tree Level Order Traversal",
+      "timestamp": 1797426159
+    },
+    {
+      "slug": "invert-binary-tree",
+      "title": "Invert Binary Tree",
+      "timestamp": 1797426142
+    },
+    {
+      "slug": "same-tree",
+      "title": "Same Tree",
+      "timestamp": 1797426113
+    },
+    {
+      "slug": "maximum-depth-of-binary-tree",
+      "title": "Maximum Depth of Binary Tree",
+      "timestamp": 1797426100
+    },
+    {
+      "slug": "remove-nth-node-from-end-of-list",
+      "title": "Remove Nth Node From End of List",
+      "timestamp": 1797426074
+    },
+    {
+      "slug": "add-two-numbers",
+      "title": "Add Two Numbers",
+      "timestamp": 1797426061
+    },
+    {
+      "slug": "linked-list-cycle",
+      "title": "Linked List Cycle",
+      "timestamp": 1797426017
+    },
+    {
+      "slug": "dota2-senate",
+      "title": "Dota2 Senate",
+      "timestamp": 1797425959
+    },
+    {
+      "slug": "merge-two-sorted-lists",
+      "title": "Merge Two Sorted Lists",
+      "timestamp": 1797425952
+    },
+    {
+      "slug": "reverse-linked-list",
+      "title": "Reverse Linked List",
+      "timestamp": 1797425936
+    },
+    {
+      "slug": "implement-queue-using-stacks",
+      "title": "Implement Queue using Stacks",
+      "timestamp": 1797425826
+    },
+    {
+      "slug": "design-circular-deque",
+      "title": "Design Circular Deque",
+      "timestamp": 1797425816
+    },
+    {
+      "slug": "number-of-recent-calls",
+      "title": "Number of Recent Calls",
+      "timestamp": 1797425769
+    },
+    {
+      "slug": "daily-temperatures",
+      "title": "Daily Temperatures",
+      "timestamp": 1797425738
+    },
+    {
+      "slug": "evaluate-reverse-polish-notation",
+      "title": "Evaluate Reverse Polish Notation",
+      "timestamp": 1797425710
+    },
+    {
+      "slug": "implement-stack-using-queues",
+      "title": "Implement Stack using Queues",
+      "timestamp": 1797425705
+    },
+    {
+      "slug": "min-stack",
+      "title": "Min Stack",
+      "timestamp": 1797425676
+    },
+    {
+      "slug": "valid-parentheses",
+      "title": "Valid Parentheses",
+      "timestamp": 1797425655
+    },
+    {
+      "slug": "lru-cache",
+      "title": "LRU Cache",
+      "timestamp": 1797425440
+    }
+  ],
+  "calendar": {
+    "2026-05-07": 5,
+    "2026-05-09": 8,
+    "2026-05-13": 1,
+    "2026-09-29": 1,
+    "2026-10-04": 2,
+    "2026-10-18": 15,
+    "2026-10-19": 14,
+    "2026-10-20": 14,
+    "2026-10-21": 5,
+    "2026-10-22": 1,
+    "2026-10-25": 15,
+    "2026-10-26": 4,
+    "2026-11-01": 3,
+    "2026-11-02": 8,
+    "2026-11-03": 7,
+    "2026-11-12": 3,
+    "2026-11-14": 2,
+    "2026-11-15": 5,
+    "2026-11-16": 1,
+    "2026-11-26": 1,
+    "2026-11-27": 2,
+    "2026-11-28": 4,
+    "2026-11-29": 11,
+    "2026-12-01": 4,
+    "2026-12-04": 1,
+    "2026-12-05": 15,
+    "2026-12-06": 9,
+    "2026-12-13": 15,
+    "2026-12-16": 21
+  }
+}
